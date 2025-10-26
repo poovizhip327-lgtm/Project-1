@@ -1,0 +1,20 @@
+# Simple string examples
+
+# 1. Creating a string
+text = "Hello World"
+
+# 2. Printing the string
+print(text)
+
+# 3. String length
+print("Length:", len(text))
+
+# 4. Convert to uppercase and lowercase
+print("Uppercase:", text.upper())
+print("Lowercase:", text.lower())
+
+# 5. String slicing
+print("First 5 letters:", text[:5])
+
+# 6. Reverse the string
+print("Reversed:", text[::-1])
